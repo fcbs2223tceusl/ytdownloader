@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>YT Downloader (Video & MP3)</title>
+<link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+<div class="container">
+<h1>YouTube Downloader</h1>
+<p class="muted">For content you own or have permission to download. Respect YouTube's Terms of Service.</p>
+
+
+<form id="info-form">
+<input type="url" id="url" placeholder="Paste YouTube URL…" required />
+<button type="submit">Get Info</button>
+</form>
+
+
+<div id="video-meta" class="card hidden">
+<img id="thumb" alt="thumbnail" />
+<div>
+<h2 id="title"></h2>
+<p id="uploader" class="muted"></p>
+<div class="actions">
+<label>MP3 Quality
+<select id="mp3-quality">
+<option value="128">128 kbps</option>
+<option value="192" selected>192 kbps</option>
+<option value="256">256 kbps</option>
+<option value="320">320 kbps</option>
+</select>
+</label>
+<button id="btn-mp3">Download MP3</button>
+</div>
+</div>
+</div>
+
+
+<h3 id="fmt-title" class="hidden">Video Formats</h3>
+<div id="formats" class="grid"></div>
+</div>
+
+
+<script src="/static/app.js"></script>
+</body>
+</html>
